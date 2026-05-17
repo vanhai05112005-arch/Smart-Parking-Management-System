@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="6.0"
+         xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd">
+
+    <!-- Controllers -->
+    <servlet>
+        <servlet-name>ProfileController</servlet-name>
+        <servlet-class>controller.ProfileController</servlet-class>
+    </servlet>
+
+    <servlet>
+        <servlet-name>AddSpotController</servlet-name>
+        <servlet-class>controller.AddSpotController</servlet-class>
+    </servlet>
+
+    <servlet>
+        <servlet-name>SpotController</servlet-name>
+        <servlet-class>controller.SpotController</servlet-class>
+    </servlet>
+
+    <servlet>
+        <servlet-name>SpotDetailController</servlet-name>
+        <servlet-class>controller.SpotDetailController</servlet-class>
+    </servlet>
+
+    <servlet>
+        <servlet-name>ZoneController</servlet-name>
+        <servlet-class>controller.ZoneController</servlet-class>
+    </servlet>
+
+    <servlet>
+        <servlet-name>ManageSpotController</servlet-name>
+        <servlet-class>controller.ManageSpotController</servlet-class>
+    </servlet>
+
+    <servlet>
+        <servlet-name>PricingController</servlet-name>
+        <servlet-class>controller.PricingController</servlet-class>
+    </servlet>
+
+    <!-- Mapping -->
+    <servlet-mapping>
+        <servlet-name>ProfileController</servlet-name>
+        <url-pattern>/profile</url-pattern>
+    </servlet-mapping>
+
+    <servlet-mapping>
+        <servlet-name>ProfileController</servlet-name>
+        <url-pattern>/manage-users</url-pattern>
+    </servlet-mapping>
+
+    <servlet-mapping>
+        <servlet-name>AddSpotController</servlet-name>
+        <url-pattern>/add-spot</url-pattern>
+    </servlet-mapping>
+
+    <servlet-mapping>
+        <servlet-name>SpotController</servlet-name>
+        <url-pattern>/spots</url-pattern>
+    </servlet-mapping>
+
+    <servlet-mapping>
+        <servlet-name>SpotDetailController</servlet-name>
+        <url-pattern>/spot-detail</url-pattern>
+    </servlet-mapping>
+
+    <servlet-mapping>
+        <servlet-name>ZoneController</servlet-name>
+        <url-pattern>/manage-zones</url-pattern>
+    </servlet-mapping>
+
+    <servlet-mapping>
+        <servlet-name>ManageSpotController</servlet-name>
+        <url-pattern>/manage-spot</url-pattern>
+    </servlet-mapping>
+
+    <servlet-mapping>
+        <servlet-name>PricingController</servlet-name>
+        <url-pattern>/manage-pricing</url-pattern>
+    </servlet-mapping>
+
+</web-app>

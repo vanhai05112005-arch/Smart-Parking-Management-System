@@ -1,0 +1,7 @@
+/build/
+/nbproject/private/
+/dist/
+/target/
+.settings/
+.metadata/
+*.class
